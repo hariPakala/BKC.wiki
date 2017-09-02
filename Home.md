@@ -1,6 +1,6 @@
 # Welcome to the BKC wiki!
 
-## Installing steps in on Ubuntu
+## Installing steps on Ubuntu
 
 
 
