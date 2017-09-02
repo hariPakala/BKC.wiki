@@ -46,34 +46,34 @@ geth --datadir="ethdat" account new
 
 2) Create a custom genesis file 'genesis.json' as below 
 
-{
-    "config": {
-        "chainId": 15,
-        "homesteadBlock": 0,
-        "eip155Block": 0,
-        "eip158Block": 0
-    },
-    "difficulty": "200000000",
-    "gasLimit": "2100000",
-    "alloc": {
-        "account Id 1": { "balance": "30000000000000000000000000" },
-        "account Id 2": { "balance": "40000000000000000000000000" }
-    }
-}
+`{`
+    `"config": {`
+        `"chainId": 15,`
+        `"homesteadBlock": 0,`
+        `"eip155Block": 0,`
+        `"eip158Block": 0`
+    `},`
+    `"difficulty": "200000000",`
+    `"gasLimit": "2100000",`
+    `"alloc": {`
+        `"account Id 1": { "balance": "30000000000000000000000000" },`
+        `"account Id 2": { "balance": "40000000000000000000000000" }`
+    `}`
+`}`
 
 3) Initialize the genesis block
 
-geth --datadir="ethdat" init genesis.json
+`geth --datadir="ethdat" init genesis.json`
 
 4) Start geth using the below command
 
-geth \
- --datadir="ethdat" \
- --maxpeers 3 \
- --networkid 13 \
- --rpc \
- --rpccorsdomain "*" \
- console
+`geth \`
+ `--datadir="ethdat" \`
+ `--maxpeers 3 \`
+ `--networkid 13 \`
+ `--rpc \`
+ `--rpccorsdomain "*" \`
+ `console`
 
 5) Once the geth is started, a node is created. Extract the node information
 
