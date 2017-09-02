@@ -36,6 +36,80 @@ https://github.com/ethereum/mist/releases/download/v0.9.0/Ethereum-Wallet-linux6
 git clone https://github.com/carsenk/explorer
 
 
+## Setting up multi (2) node Ethereum Private Chain
 
+### Server 1
 
+1) Create a data directory ethdat and create two accounts as below. Please do not forget passphrase
+
+geth --datadir="ethdat" account new
+
+2) Create a custom genesis file 'genesis.json' as below 
+
+{
+    "config": {
+        "chainId": 15,
+        "homesteadBlock": 0,
+        "eip155Block": 0,
+        "eip158Block": 0
+    },
+    "difficulty": "200000000",
+    "gasLimit": "2100000",
+    "alloc": {
+        "account Id 1": { "balance": "30000000000000000000000000" },
+        "account Id 2": { "balance": "40000000000000000000000000" }
+    }
+}
+
+3) Initialize the genesis block
+
+geth --datadir="ethdat" init genesis.json
+
+4) Start geth using the below command
+
+geth \
+ --datadir="ethdat" \
+ --maxpeers 3 \
+ --networkid 13 \
+ --rpc \
+ --rpccorsdomain "*" \
+ console
+
+5) Once the geth is started, a node is created. Extract the node information
+
+admin.nodeInfo.enode
+
+it looks like 
+
+"enode://175411f08ac89be3abcXxxxxxxxxxxxxxxxxxad14b3a3c6f33f3f9b913385ab5ef4b1db52fd7366665d01b5b1b21357001b73406b3c24bfe37b58d@[::]:30303"
+
+6) Seth etherebase for the node
+
+miner.setEtherbase('account 1')
+
+### Server 2
+
+1) Create a data directory ethdat
+2) Create a file 'static-nodes.json' with the below contents. Include the ip address of the first server.
+
+[
+"enode://175411f08ac89be3abcXxxxxxxxxxxxxxxxxxad14b3a3c6f33f3f9b913385ab5ef4b1db52fd7366665d01b5b1b21357001b73406b3c24bfe37b58d@xxx.xxx.x.x:30303"
+]
+
+3) Initialize the genesis using the same 'genesis.json' file, used in server 2
+
+4) Start geth, a new node is created.
+
+5)  Seth etherebase for the node
+
+miner.setEtherbase('account 1')
+ 
+6) To check whether both the nodes are paired.
+
+admin.Peers
+net.PeerCount
+
+### start miners in both the nodes
+
+miner.start(1)
 
