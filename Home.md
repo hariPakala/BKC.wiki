@@ -108,9 +108,20 @@ miner.setEtherbase('account 1')
 6) To check whether both the nodes are paired.
 
 admin.Peers
-net.PeerCount
+net.Pee:rCount
 
-### start miners in both the nodes
+### Start miners in both the nodes
 
 miner.start(1)
 
+Block synchronyzation starts very slowly, same is the case with new block creation
+
+### Start Ethereum Wallet
+
+EThereum-Wallet:~$ ethereumwallet --datadir='ethdat' --rpc 'http://localhost:8545'
+
+### Start Ethereum block explorer
+
+Explorer:~$ sudo npm start
+
+open the url 'http://localhost:8545/' in browser
