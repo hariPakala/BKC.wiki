@@ -2,7 +2,19 @@
 
 ## Installing steps on Ubuntu
 
+wget https://storage.googleapis.com/golang/go1.7.4.linux-amd64.tar.gz
+sudo tar -xvf go1.7.4.linux-amd64.tar.gz
+sudo mv go /usr/local
+gedit ~/.bashrc
 
+GOROOT="/usr/local/go"
+PATH=$GOROOT/bin:$GOROOT/BIN:$PATH
+GETH_HOME="/home/hari/go-ethereum/build"
+PATH=$GETH_HOME/bin:$GETH_HOME/BIN:$PATH
+export JAVA_HOME
+export GOROOT
+export GETH_HOME 
+export PATH
 
 ### Node.js
 
