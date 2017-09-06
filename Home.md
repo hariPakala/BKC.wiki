@@ -58,7 +58,7 @@ geth --datadir="ethdat" account new
 
 2) Create a custom genesis file 'genesis.json' as below 
 
-
+```javascript
 {
     "config": {
         "chainId": 15,
@@ -74,6 +74,7 @@ geth --datadir="ethdat" account new
     }
 }
 
+```
 3) Initialize the genesis block
 
 `geth --datadir="ethdat" init genesis.json`
