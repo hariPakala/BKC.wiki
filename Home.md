@@ -65,7 +65,9 @@ git clone https://github.com/carsenk/explorer
 
 1) Create a data directory ethdat and create two accounts as below. Please do not forget passphrase
 
+```javascript
 geth --datadir="ethdat" account new
+```
 
 2) Create a custom genesis file 'genesis.json' as below 
 
@@ -84,14 +86,16 @@ geth --datadir="ethdat" account new
         "account Id 2": { "balance": "40000000000000000000000000" }
     }
 }
-
 ```
 3) Initialize the genesis block
 
-`geth --datadir="ethdat" init genesis.json`
+```javascript
+geth --datadir="ethdat" init genesis.json`
+```
 
 4) Start geth using the below command
 
+```javascript
 geth \
  --datadir="ethdat" \
  --maxpeers 3 \
@@ -99,14 +103,17 @@ geth \
  --rpc \
  --rpccorsdomain "*" \
  console
+```
 
 5) Once the geth is started, a node is created. Extract the node information
 
 admin.nodeInfo.enode
 
-it looks like 
-
+it looks like
+ 
+```javascript
 "enode://175411f08ac89be3abcXxxxxxxxxxxxxxxxxxad14b3a3c6f33f3f9b913385ab5ef4b1db52fd7366665d01b5b1b21357001b73406b3c24bfe37b58d@[::]:30303"
+```
 
 6) Seth etherebase for the node
 
@@ -142,10 +149,10 @@ Block synchronyzation starts very slowly, same is the case with new block creati
 
 ### Start Ethereum Wallet
 
+
 EThereum-Wallet:~$ ethereumwallet --datadir='ethdat' --rpc 'http://localhost:8545'
 
 ### Start Ethereum block explorer
-
 Explorer:~$ sudo npm start
 
 open the url 'http://localhost:8545/' in browser
