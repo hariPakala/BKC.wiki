@@ -7,7 +7,6 @@
 wget https://storage.googleapis.com/golang/go1.9.linux-amd64.tar.gz
 sudo tar -xvf go1.9.linux-amd64.tar.gz
 sudo mv go /usr/local
-gedit ~/.bashrc
 
 GOROOT="/usr/local/go"
 PATH=$GOROOT/bin:$GOROOT/BIN:$PATH
@@ -40,7 +39,7 @@ sudo apt install atom
 git clone https://github.com/ethereum/go-ethereum.git
 go-ethereum:~$ make geth
 
-\\
+
 GETH_HOME="../go-ethereum/build"
 PATH=$GETH_HOME/bin:$GETH_HOME/BIN:$PATH
 export GETH_HOME 
