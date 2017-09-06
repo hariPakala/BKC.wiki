@@ -8,7 +8,7 @@ wget https://storage.googleapis.com/golang/go1.9.linux-amd64.tar.gz
 sudo tar -xvf go1.9.linux-amd64.tar.gz
 sudo mv go /usr/local
 gedit ~/.bashrc
-\\
+
 GOROOT="/usr/local/go"
 PATH=$GOROOT/bin:$GOROOT/BIN:$PATH
 export GOROOT
@@ -109,24 +109,24 @@ geth \
 
 5) Once the geth is started, a node is created. Extract the node information
 
-admin.nodeInfo.enode
+   admin.nodeInfo.enode
 
-it looks like
+   it looks like
  
 ```javascript
 "enode://175411f08ac89be3abcXxxxxxxxxxxxxxxxxxad14b3a3c6f33f3f9b913385ab5ef4b1db52fd7366665d01b5b1b21357001b73406b3c24bfe37b58d@[::]:30303"
 ```
 
-6) Seth etherebase for the node
+6) Set etherebase for the node
 
-miner.setEtherbase('account 1')
+   miner.setEtherbase('account 1')
 
 ### Server 2
 
 1) Create a data directory ethdat
 2) Create a file 'static-nodes.json' with the below contents. Include the ip address of the first server.
 ```javascript
-[
+    [
 "enode://175411f08ac89be3abcXxxxxxxxxxxxxxxxxxad14b3a3c6f33f3f9b913385ab5ef4b1db52fd7366665d01b5b1b21357001b73406b3c24bfe37b58d@xxx.xxx.x.x:30303"
 ]
 ```
@@ -134,27 +134,27 @@ miner.setEtherbase('account 1')
 
 4) Start geth, a new node is created.
 
-5)  Seth etherebase for the node
+5) Set etherebase for the node
 
-miner.setEtherbase('account 1')
+   miner.setEtherbase('account 1')
  
 6) To check whether both the nodes are paired.
 
-admin.Peers
-net.Pee:rCount
+   admin.Peers
+   net.PeerCount
 
 ### Start miners in both the nodes
 
-miner.start(1)
+   miner.start(1)
 
-Block synchronyzation starts very slowly, same is the case with new block creation
+   Block synchronyzation starts very slowly, same is the case with new block creation
 
 ### Start Ethereum Wallet
 
 
-EThereum-Wallet:~$ ethereumwallet --datadir='ethdat' --rpc 'http://localhost:8545'
+   EThereum-Wallet:~$ ethereumwallet --datadir='ethdat' --rpc 'http://localhost:8545'
 
 ### Start Ethereum block explorer
-Explorer:~$ sudo npm start
+   Explorer:~$ sudo npm start
 
-open the url 'http://localhost:8545/' in browser
+   open the url 'http://localhost:8545/' in browser
