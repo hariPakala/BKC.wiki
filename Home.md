@@ -2,20 +2,16 @@
 
 ## Installing steps on Ubuntu
 
+### Node.js
 ```javascript
-wget https://storage.googleapis.com/golang/go1.7.4.linux-amd64.tar.gz
-sudo tar -xvf go1.7.4.linux-amd64.tar.gz
+wget https://storage.googleapis.com/golang/go1.9.linux-amd64.tar.gz
+sudo tar -xvf go1.9.linux-amd64.tar.gz
 sudo mv go /usr/local
 gedit ~/.bashrc
-```
-
-```javascript
+\\
 GOROOT="/usr/local/go"
 PATH=$GOROOT/bin:$GOROOT/BIN:$PATH
-GETH_HOME="../go-ethereum/build"
-PATH=$GETH_HOME/bin:$GETH_HOME/BIN:$PATH
 export GOROOT
-export GETH_HOME 
 export PATH
 ```
 
@@ -41,10 +37,15 @@ sudo apt install atom
 
 ### go-Ethereum
 ```javascript
-sudo apt-get install software-properties-common
-sudo add-apt-repository -y ppa:ethereum/ethereum
-sudo apt-get update
-sudo apt-get install ethereum
+git clone https://github.com/ethereum/go-ethereum.git
+go-ethereum:~$ make geth
+
+\\
+GETH_HOME="../go-ethereum/build"
+PATH=$GETH_HOME/bin:$GETH_HOME/BIN:$PATH
+export GETH_HOME 
+export PATH
+
 ```
 
 ### Ethereum Wallet
