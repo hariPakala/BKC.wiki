@@ -7,6 +7,7 @@ sudo tar -xvf go1.7.4.linux-amd64.tar.gz
 sudo mv go /usr/local
 gedit ~/.bashrc
 
+```javascript
 GOROOT="/usr/local/go"
 PATH=$GOROOT/bin:$GOROOT/BIN:$PATH
 GETH_HOME="/home/hari/go-ethereum/build"
@@ -15,6 +16,7 @@ export JAVA_HOME
 export GOROOT
 export GETH_HOME 
 export PATH
+```
 
 ### Node.js
 
@@ -33,12 +35,12 @@ sudo apt install atom
 
 
 ### go-Ethereum
-
+```javascript
 sudo apt-get install software-properties-common
 sudo add-apt-repository -y ppa:ethereum/ethereum
 sudo apt-get update
 sudo apt-get install ethereum
-
+```
 ### Ethereum Wallet
 
 https://github.com/ethereum/mist/releases/download/v0.9.0/Ethereum-Wallet-linux64-0-9-0.zip
@@ -105,11 +107,11 @@ miner.setEtherbase('account 1')
 
 1) Create a data directory ethdat
 2) Create a file 'static-nodes.json' with the below contents. Include the ip address of the first server.
-
+```javascript
 [
 "enode://175411f08ac89be3abcXxxxxxxxxxxxxxxxxxad14b3a3c6f33f3f9b913385ab5ef4b1db52fd7366665d01b5b1b21357001b73406b3c24bfe37b58d@xxx.xxx.x.x:30303"
 ]
-
+```
 3) Initialize the genesis using the same 'genesis.json' file, used in server 2
 
 4) Start geth, a new node is created.
