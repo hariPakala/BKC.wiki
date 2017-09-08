@@ -1,10 +1,12 @@
 
 1) Create a new folder 'learnSol'
-   learnSol $:- truffle init 
-   Truffle initialize creates a folder a set components as below.
+```javascript
+      learnSol $:- truffle init 
+```
+   Truffle initialize creates a folder structure with a set components as below.
 
 ```javascript
- '|-- hpa',
+ '|-- learnSol',
   '    |-- package-lock.json',
   '    |-- truffle.js',
   '    |-- contracts',
