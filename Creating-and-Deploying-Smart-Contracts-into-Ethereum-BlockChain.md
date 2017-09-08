@@ -64,23 +64,48 @@ module.exports = function(deployer) {
 
 ```
 
-3) Enter into truffle console from the folder
+5) From a command prompt, enter into truffle console mode inside the 'learnSol' folder.
 
-4) Compile the code
+```javascript
+  
+   truffle console
 
-5) Migrate the code
+```
 
-6) Create an instance for the deployed the contract
+6) Migrate the code
 
+
+```javascript
+  
+   truffle console
+
+```
+
+7) Create an instance for the deployed the contract
+
+```javascript
+  
       HelloWorld.deployed().then(function(instance){hello1=instance})
 
+```
+   
 7) Accessing contract member functions
 
-         hello1.balance.call()     // to check value of a variable 
+```javascript
+  
+         hello1.bal.call()     // to check value of a variable 
 
-	hello1.deposit(100).then(console.log) // to call a function deposit
+	hello1.depo(100).then(console.log) // to call a function deposit
 
+```
+  
 8) Accessing contract address and ABI
 
+```javascript
+  
 hello1.address
 hello1.abi
+
+
+```
+  
