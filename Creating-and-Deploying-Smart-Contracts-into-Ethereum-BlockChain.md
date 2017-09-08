@@ -52,6 +52,17 @@ pragma solidity ^0.4.4;
   }
 
 ```
+4) Add an entry into 2_deploy_contracts for the HelloWorld contract.
+
+```javascript
+
+var HelloWorld = artifacts.require("./HelloWorld.sol");
+
+module.exports = function(deployer) {
+  deployer.deploy(HelloWorld);
+};
+
+```
 
 3) Enter into truffle console from the folder
 
