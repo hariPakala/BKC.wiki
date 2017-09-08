@@ -22,10 +22,36 @@
  
 ```
 
-2) Create a new file HelloWorld.sol in contracts folders.
+2) Create a new file HelloWorld.sol in contracts folders and copy the below code.
 
 
+```javascript
 
+pragma solidity ^0.4.4;
+
+  contract HelloWorld
+  {
+    uint public bal; // positve Integer
+    //construtor
+
+    function HelloWorld()
+    {
+      bal = 1000;
+    }
+
+    function depo(uint deposit_amount) returns(uint latest_balance)
+    {
+      bal += deposit_amount;
+      return bal;
+    }
+
+    function bal() returns(uint latest_balance)
+    {
+      return 10;
+    }
+  }
+
+```
 
 3) Enter into truffle console from the folder
 
