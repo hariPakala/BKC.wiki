@@ -68,7 +68,7 @@ module.exports = function(deployer) {
 
 ```javascript
   
-   truffle console
+   truffle compile
 
 ```
 
@@ -77,7 +77,7 @@ module.exports = function(deployer) {
 
 ```javascript
   
-   truffle console
+   truffle migrate
 
 ```
 
@@ -85,7 +85,7 @@ module.exports = function(deployer) {
 
 ```javascript
   
-      HelloWorld.deployed().then(function(instance){hello1=instance})
+   HelloWorld.deployed().then(function(instance){hello1=instance})
 
 ```
    
@@ -93,9 +93,9 @@ module.exports = function(deployer) {
 
 ```javascript
   
-         hello1.bal.call()     // to check value of a variable 
+   hello1.bal.call()     // to check value of a variable 
 
-	hello1.depo(100).then(console.log) // to call a function deposit
+   hello1.depo(100).then(console.log) // to call a function deposit
 
 ```
   
@@ -103,8 +103,8 @@ module.exports = function(deployer) {
 
 ```javascript
   
-hello1.address
-hello1.abi
+   hello1.address
+   hello1.abi
 
 
 ```
