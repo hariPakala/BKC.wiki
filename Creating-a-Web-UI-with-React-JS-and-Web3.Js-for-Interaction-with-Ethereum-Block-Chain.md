@@ -6,7 +6,7 @@ npm install -g create-react-app
 create-react-app ethwebui
 
 ```
-A folder structure with a set of components are created as below
+   A folder structure with a set of components are created as below
 
 ```javascript
 
@@ -30,3 +30,4 @@ A folder structure with a set of components are created as below
   '        |-- registerServiceWorker.js',
   '' 
 ```
+2)
