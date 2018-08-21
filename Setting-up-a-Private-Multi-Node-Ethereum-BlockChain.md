@@ -97,13 +97,7 @@ geth --datadir="ethdat" init genesis.json`
 4) Start geth using the below command
 
 ```javascript
-geth \
- --datadir="ethdat" \
- --maxpeers 3 \
- --networkid 13 \
- --rpc \
- --rpccorsdomain "*" \
- console
+geth  --datadir="ethdat"  --maxpeers 3  --networkid 13  --rpc  --rpccorsdomain "*"  console  --rpcapi="db,eth,net,web3,personal,web3"
 ```
 
 5) Once the geth is started, a node is created. Extract the node information
