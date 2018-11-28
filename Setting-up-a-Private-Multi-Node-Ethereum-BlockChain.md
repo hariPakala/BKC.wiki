@@ -97,7 +97,7 @@ geth --datadir="ethdat" init genesis.json`
 4) Start geth using the below command
 
 ```javascript
-geth  --datadir="ethdat"  --maxpeers 3  --networkid 13  --rpc  --rpccorsdomain "*"  console  --rpcapi="db,eth,net,web3,personal,web3"
+geth --datadir="ethdat" --networkid 15  console --rpc --rpcport "8545" --rpcaddr "0.0.0.0" --rpccorsdomain "*" --rpcapi "eth,net,web3,miner,debug,personal,rpc" maxpeers 3  
 ```
 
 5) Once the geth is started, a node is created. Extract the node information
@@ -145,7 +145,7 @@ geth  --datadir="ethdat"  --maxpeers 3  --networkid 13  --rpc  --rpccorsdomain "
 ### Start Ethereum Wallet
 
 
-   EThereum-Wallet:~$ ethereumwallet --datadir='ethdat' --rpc 'http://localhost:8545'
+   EThereum-Wallet:~$ ethereumwallet --datadir='/home/rechner1/go-ethereum/build/bin/ethdat' --rpc 'http://localhost:8545'
 
 ### Start Ethereum block explorer
    Explorer:~$ sudo npm start
