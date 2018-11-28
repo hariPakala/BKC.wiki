@@ -83,8 +83,9 @@ geth --datadir="ethdat" account new
     "difficulty": "200000000",
     "gasLimit": "2100000",
     "alloc": {
-        "account Id 1": { "balance": "30000000000000000000000000" },
-        "account Id 2": { "balance": "40000000000000000000000000" }
+        "0xa37ceef0632201e7ab06e969fed35c7b9237a2fb": { "balance": "300" },
+        "0x78372917e11e3ce5f4e7868e8946580a5c4a2f06": { "balance": "4" },
+	"0xe7ec6eb3c157852f102983b2f2444c7674a86da7": { "balance": "4" }
     }
 }
 ```
@@ -151,3 +152,4 @@ geth --datadir="ethdat" --networkid 15  console --rpc --rpcport "8545" --rpcaddr
    Explorer:~$ sudo npm start
 
    open the url 'http://localhost:8545/' in browser
+return big.NewInt(100)
