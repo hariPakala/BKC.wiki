@@ -108,7 +108,7 @@ geth --datadir="ethdat" --networkid 15  console --rpc --rpcport "8545" --rpcaddr
    it looks like
  
 ```javascript
-"enode://175411f08ac89be3abcXxxxxxxxxxxxxxxxxxad14b3a3c6f33f3f9b913385ab5ef4b1db52fd7366665d01b5b1b21357001b73406b3c24bfe37b58d@[::]:30303"
+"enode://df90a478ce6f753df617d4ef3617d7facc2e7687332f69bf6b3facff56afff167bc12a5b009caf77d1c2d5b4bfded2800f53931726f03890bff1308bc197f757@[::]:30303?discport=0"
 ```
 
 6) Set etherebase for the node
