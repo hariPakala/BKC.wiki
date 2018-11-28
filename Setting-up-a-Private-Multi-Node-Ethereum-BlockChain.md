@@ -83,9 +83,9 @@ geth --datadir="ethdat" account new
     "difficulty": "200000000",
     "gasLimit": "2100000",
     "alloc": {
-        "0xa37ceef0632201e7ab06e969fed35c7b9237a2fb": { "balance": "300" },
-        "0x78372917e11e3ce5f4e7868e8946580a5c4a2f06": { "balance": "4" },
-	"0xe7ec6eb3c157852f102983b2f2444c7674a86da7": { "balance": "4" }
+        "0x436df750e77839f5e69f9a86d7d0ce422caa2e73": { "balance": "300" },
+        "0x0536f4a2aa3ff98d457ea4fb722acb27e6eaf7d7": { "balance": "4" },
+	"0xc5b297204f5a2b27e8a722103b53d5b321a7209a": { "balance": "4" }
     }
 }
 ```
@@ -98,7 +98,7 @@ geth --datadir="ethdat" init genesis.json`
 4) Start geth using the below command
 
 ```javascript
-geth --datadir="ethdat" --networkid 15  console --rpc --rpcport "8545" --rpcaddr "0.0.0.0" --rpccorsdomain "*" --rpcapi "eth,net,web3,miner,debug,personal,rpc" maxpeers 3  
+geth --datadir="ethdat" --networkid 15 console --rpc --rpcport "8545" --rpcaddr "0.0.0.0" --rpccorsdomain "*" --rpcapi "eth,net,web3,miner,debug,personal,rpc" --maxpeers 4 --fast
 ```
 
 5) Once the geth is started, a node is created. Extract the node information
