@@ -55,7 +55,7 @@ npm install -g truffle
 ### go-Ethereum
 ```javascript
 https://github.com/ethereum/go-ethereum/archive/v1.7.3.zip
-go-ethereum:~$ make geth
+go-ethereum:~$ make all
 
 
 GETH_HOME="../go-ethereum/build"
