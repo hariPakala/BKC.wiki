@@ -91,21 +91,55 @@ geth --datadir="ethdat" account new
 2) Create a custom genesis file 'genesis.json' as below 
 
 ```javascript
-{
-    "config": {
-        "chainId": 15,
-        "homesteadBlock": 0,
-        "eip155Block": 0,
-        "eip158Block": 0
-    },
-    "difficulty": "200000000",
-    "gasLimit": "2100000",
-    "alloc": {
-        "0x436df750e77839f5e69f9a86d7d0ce422caa2e73": { "balance": "300" },
-        "0x0536f4a2aa3ff98d457ea4fb722acb27e6eaf7d7": { "balance": "4" },
-	"0xc5b297204f5a2b27e8a722103b53d5b321a7209a": { "balance": "4" }
-    }
-}
+
+$ cd go-ethereum-1.7.3/build/bin
+$ go-ethereum-1.7.3/build/bin ./puppeth
+
+Please specify a network name to administer (no spaces, please)
+$ testgeth
+
+What would you like to do? (default = stats)
+ 1. Show network stats
+ 2. Configure new genesis
+ 3. Track new remote server
+ 4. Deploy network components
+
+$ 2
+
+Which consensus engine to use? (default = clique)
+ 1. Ethash - proof-of-work
+ 2. Clique - proof-of-authority
+
+$ 2.
+
+How many seconds should blocks take? (default = 15)
+$ 15.
+
+Which accounts are allowed to seal? (mandatory at least one)
+$0x 
+
+Which accounts should be pre-funded? (advisable at least one)
+$0x
+
+Specify your chain/network ID if you want an explicit one (default = random)
+$ 5353
+
+Anything fun to embed into the genesis block? (max 32 bytes)
+$
+
+What would you like to do? (default = stats)
+ 1. Show network stats
+ 2. Manage existing genesis
+ 3. Track new remote server
+ 4. Deploy network components
+$ 2
+1. Modify existing fork rules
+2. Export genesis configuration
+$ 2
+
+Which file to save the genesis into? (default = testgeth.json)
+$
+CTRL + D 
 ```
 3) Initialize the genesis block
 
