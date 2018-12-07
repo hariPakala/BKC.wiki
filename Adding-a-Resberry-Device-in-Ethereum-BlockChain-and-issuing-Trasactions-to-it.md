@@ -68,7 +68,7 @@ export PATH
 ### Ethereum Wallet
 
 ```javascript
-https://github.com/ethereum/mist/releases/download/v0.9.0/Ethereum-Wallet-linux64-0-9-0.zip
+https://github.com/ethereum/mist/releases/download/v0.10.0/Ethereum-Wallet-linux64-0-10-0.zip
 ```
 
 ### Ethereum Block Explorer
