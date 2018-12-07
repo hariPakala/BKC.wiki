@@ -144,7 +144,7 @@ CTRL + D
 3) Initialize the genesis block
 
 ```javascript
-geth --datadir="ethdat" init genesis.json`
+geth --datadir="ethdat" init testgeth.json`
 ```
 
 4) Start geth using the below command
