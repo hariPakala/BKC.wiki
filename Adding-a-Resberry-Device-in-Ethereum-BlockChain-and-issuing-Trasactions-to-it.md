@@ -85,7 +85,9 @@ git clone https://github.com/carsenk/explorer
 1) Create a data directory ethdat and create two accounts as below. Please do not forget passphrase
 
 ```javascript
-geth --datadir="ethdat" account new
+geth --datadir=node1 account new
+
+geth --datadir=node2 account new
 ```
 
 2) Create a custom genesis file 'genesis.json' as below 
@@ -147,13 +149,15 @@ Set gasLimit in the geneis.json as 0x84C060
 3) Initialize the genesis block
 
 ```javascript
-geth --datadir="ethdat" init testgeth.json`
+geth --datadir=node1 init testgeth.json
+
+geth --datadir=node2 init testgeth.json
 ```
 
 4) Start geth using the below command
 
 ```javascript
-geth --datadir="ethdat" --networkid 15 console --rpc --rpcport "8545" --rpcaddr "0.0.0.0" --rpccorsdomain "*" --rpcapi "eth,net,web3,miner,debug,personal,rpc" --maxpeers 4 --fast
+geth --datadir=node1 --networkid 1588 console --rpc --rpcport "8545" --rpcaddr "0.0.0.0" --rpccorsdomain "*" --rpcapi "eth,net,web3,miner,debug,personal,rpc" --maxpeers 2 --fast
 ```
 
 5) Once the geth is started, a node is created. Extract the node information
@@ -183,7 +187,7 @@ geth --datadir="ethdat" --networkid 15 console --rpc --rpcport "8545" --rpcaddr 
 3) Initialize the genesis using the same 'genesis.json' file, used in server 2
 
 4) Start geth, a new node is created.
-
+geth --datadir=node1 --networkid 1588 console --rpc --rpcport "8546" --rpcaddr "0.0.0.0" --rpccorsdomain "*" --rpcapi "eth,net,web3,miner,debug,personal,rpc" --maxpeers 2 --fast --port 30304 --unlock 0x --targetgaslimit 0x8000000000000
 5) Set etherebase for the node
 
    miner.setEtherbase('account 1')
