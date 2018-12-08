@@ -81,7 +81,7 @@ geth --datadir="ethdat" account new
         "eip158Block": 0
     },
     "difficulty": "200000000",
-    "gasLimit": "2100000",
+    "gasLimit": "0x84C060",
     "alloc": {
         "0x436df750e77839f5e69f9a86d7d0ce422caa2e73": { "balance": "300" },
         "0x0536f4a2aa3ff98d457ea4fb722acb27e6eaf7d7": { "balance": "4" },
