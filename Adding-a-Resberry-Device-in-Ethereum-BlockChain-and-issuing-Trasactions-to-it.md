@@ -187,7 +187,9 @@ geth --datadir=node1 --networkid 1588 console --rpc --rpcport "8545" --rpcaddr "
 3) Initialize the genesis using the same 'genesis.json' file, used in server 2
 
 4) Start geth, a new node is created.
+```javascript
 geth --datadir=node1 --networkid 1588 console --rpc --rpcport "8546" --rpcaddr "0.0.0.0" --rpccorsdomain "*" --rpcapi "eth,net,web3,miner,debug,personal,rpc" --maxpeers 2 --fast --port 30304 --unlock 0x --targetgaslimit 0x8000000000000
+```
 5) Set etherebase for the node
 
    miner.setEtherbase('account 1')
