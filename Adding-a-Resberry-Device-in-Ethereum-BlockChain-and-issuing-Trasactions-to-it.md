@@ -141,6 +141,9 @@ Which file to save the genesis into? (default = testgeth.json)
 $
 CTRL + D 
 ```
+```javascript
+Set gasLimit in the geneis.json as 0x84C060
+```
 3) Initialize the genesis block
 
 ```javascript
