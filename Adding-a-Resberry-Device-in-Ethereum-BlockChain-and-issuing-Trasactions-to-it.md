@@ -157,7 +157,7 @@ geth --datadir=node2 init testgeth.json
 4) Start geth using the below command
 
 ```javascript
-geth --datadir=node1 --networkid 1588 console --rpc --rpcport "8545" --rpcaddr "0.0.0.0" --rpccorsdomain "*" --rpcapi "eth,net,web3,miner,debug,personal,rpc" --maxpeers 2 --fast
+geth --datadir=node1 --networkid 1588 console --rpc --rpcport "8545" --rpcaddr "0.0.0.0" --rpccorsdomain "*" --rpcapi "eth,net,web3,miner,debug,personal,rpc" --maxpeers 2 --syncmode="full"
 ```
 
 5) Once the geth is started, a node is created. Extract the node information
