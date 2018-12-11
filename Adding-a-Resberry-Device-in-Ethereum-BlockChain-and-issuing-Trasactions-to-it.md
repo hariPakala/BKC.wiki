@@ -37,7 +37,7 @@ sudo apt-get install golang
 ### Node.js
 
 ```javascript
-https://nodejs.org/download/release/v6.12.0/node-v6.12.0.tar.gz
+wget https://nodejs.org/download/release/v6.12.0/node-v6.12.0.tar.gz
 sudo tar -zxvf node-v6.12.0.tar.gz
 cd node-v6.12.0
 ./configure
