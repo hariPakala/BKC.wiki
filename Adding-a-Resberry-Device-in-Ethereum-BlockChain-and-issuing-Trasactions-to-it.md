@@ -85,9 +85,9 @@ git clone https://github.com/carsenk/explorer
 1) Create a data directory ethdat and create two accounts as below. Please do not forget passphrase
 
 ```javascript
-geth --datadir=node1 account new
+./geth --datadir=node1 account new
 
-geth --datadir=node2 account new
+./geth --datadir=node2 account new
 ```
 
 2) Create a custom genesis file 'genesis.json' as below 
