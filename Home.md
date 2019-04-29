@@ -1,1 +1,1 @@
-ss
+Different exercises for Ethereum BLockchain 
